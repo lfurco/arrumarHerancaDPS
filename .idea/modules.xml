@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/pp1siccp-2026-main/ClasseObjeto/ClasseObjeto.iml" filepath="$PROJECT_DIR$/pp1siccp-2026-main/ClasseObjeto/ClasseObjeto.iml" />
+      <module fileurl="file://$PROJECT_DIR$/pp1siccp-2026-main/Encapsulamento/Encapsulamento.iml" filepath="$PROJECT_DIR$/pp1siccp-2026-main/Encapsulamento/Encapsulamento.iml" />
+      <module fileurl="file://$PROJECT_DIR$/pp1siccp-2026-main/Heranca/Heranca.iml" filepath="$PROJECT_DIR$/pp1siccp-2026-main/Heranca/Heranca.iml" />
+      <module fileurl="file://$PROJECT_DIR$/pp1siccp-2026-main/TodoParte/TodoParte.iml" filepath="$PROJECT_DIR$/pp1siccp-2026-main/TodoParte/TodoParte.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/pp1siccp-2026-main.iml" filepath="$PROJECT_DIR$/.idea/pp1siccp-2026-main.iml" />
+    </modules>
+  </component>
+</project>
